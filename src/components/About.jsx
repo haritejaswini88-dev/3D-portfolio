@@ -1,7 +1,6 @@
 import React from 'react';
-import stackImage from '../assets/about/haritejaswini-avatar.png';
+import stackImage from '../assets/about/haritejaswini-about.png';
 import { aboutContent } from '../data/portfolioData';
-
 // Tech stack SVG icons rendered inline for crisp rendering
 const JavaIcon = () => (
   <div className="flex flex-col items-center gap-2">
